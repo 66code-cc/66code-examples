@@ -1,8 +1,8 @@
 # 66code API Examples — GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 & Image Generation
 
-Minimal, zero-dependency code examples and client configurations for the [66code](https://66code.cc/?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) OpenAI-compatible and Anthropic-native AI API gateway — one API key across **149 live models** (observed 2026-12-12) including **GPT-6.3 Astra**, **Claude Fable 5.2**, **Gemini 4 Neon**, **DeepSeek V4.1**, **GLM-5.4**, **Kimi K3**, **MiniMax M4**, **Nano Banana 3**, and **GPT-Image 2.6**.
+> **Language / 语言**：**English** | [简体中文](./README.zh-CN.md)
 
-> 中文速览：本仓库提供 [66code](https://66code.cc/?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) 的零依赖最小可跑代码（cURL / Python / Node.js / 流式 SSE / 文生图）与 **Claude Code、Codex、Cursor、Cline、Cherry Studio** 接入配置，一个 Key 同时兼容 OpenAI 与 Anthropic 原生双协议。
+Minimal, zero-dependency code examples and client configurations for the [66code](https://66code.cc/?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) OpenAI-compatible and Anthropic-native AI API gateway — one API key across **149 live models** (observed 2026-12-12) including **GPT-6.3 Astra**, **Claude Fable 5.2**, **Gemini 4 Neon**, **DeepSeek V4.1**, **GLM-5.4**, **Kimi K3**, **MiniMax M4**, **Nano Banana 3**, and **GPT-Image 2.6**.
 
 ---
 
