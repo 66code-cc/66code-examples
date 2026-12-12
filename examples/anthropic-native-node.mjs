@@ -1,10 +1,15 @@
-// Anthropic 原生协议示例：https://api.66code.cc
-// 用法：export SIXTY_SIX_CODE_API_KEY="sk-..." MODEL_ID="<MODEL_ID>" && node examples/anthropic-native-node.mjs
-// 只用 Node 内置 fetch（Node 18+），不依赖任何第三方包。
+// Anthropic-native Messages API example (Node.js 18+ built-in fetch, zero deps)
+// Endpoint: https://api.66code.cc/v1/messages
+// Usage:
+//   export SIXTY_SIX_CODE_API_KEY="sk-..."
+//   export MODEL_ID="claude-fable-5-2"
+//   node examples/anthropic-native-node.mjs
+
 const apiKey = process.env.SIXTY_SIX_CODE_API_KEY;
-const model = process.env.MODEL_ID; // 从 66code 控制台复制真实模型 ID，如 claude-sonnet-5-5
-if (!apiKey || !model) {
-  console.error("请先 export SIXTY_SIX_CODE_API_KEY 和 MODEL_ID");
+const model = process.env.MODEL_ID || "claude-fable-5-2";
+
+if (!apiKey) {
+  console.error("Please export SIXTY_SIX_CODE_API_KEY first.");
   process.exit(1);
 }
 
@@ -18,8 +23,13 @@ const resp = await fetch("https://api.66code.cc/v1/messages", {
   body: JSON.stringify({
     model,
     max_tokens: 256,
-    messages: [{ role: "user", content: "用一句话介绍你自己。" }],
+    messages: [{ role: "user", content: "Introduce yourself in one sentence." }],
   }),
 });
+
 const data = await resp.json();
+if (!resp.ok) {
+  console.error("HTTP", resp.status, data);
+  process.exit(1);
+}
 console.log(data.content?.[0]?.text ?? data);
