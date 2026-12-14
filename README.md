@@ -156,6 +156,15 @@ Snapshot observed on **2026-12-12** from `GET https://api.66code.cc/api/v1/prici
 
 ---
 
+## Full Guides, Live Benchmarks & Troubleshooting (`66code.cc`)
+
+- **Dec 2026 11-Model Blind Benchmark**: [GPT-6.3 Astra vs Claude Opus 5.5, Fable 5.2 & Grok 4.7](https://66code.cc/en/gpt-6-3-astra-vs-claude-opus-5-5.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples)
+- **Gateway Comparison**: [66code vs OpenRouter (2026)](https://66code.cc/en/vs-openrouter.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples)
+- **Coding Agents & Workflows**: [Claude Code / Codex CLI / Aider](https://66code.cc/en/claude-code-codex-cli-setup.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) · [Cline & Roo Code](https://66code.cc/en/integrations/cline-roo-code.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) · [LiteLLM Proxy](https://66code.cc/en/integrations/litellm-proxy.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) · [n8n AI Automation](https://66code.cc/en/integrations/n8n-ai-automation.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples)
+- **Pricing & Error Playbooks**: [Grok 4.7 Pricing](https://66code.cc/en/grok-4-7-api-pricing.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) · [Fix Claude Code 404 / 429](https://66code.cc/en/troubleshooting/claude-code-404-rate-limit-fix.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples) · [Fix Gemini 4 429](https://66code.cc/en/troubleshooting/gemini-429-rate-limit-fix.html?utm_source=github&utm_medium=readme&utm_campaign=66code_examples)
+
+---
+
 ## Related Open-Source Tools by 66code-cc
 
 All tools below are MIT-licensed and provider-agnostic (work with official OpenAI/Anthropic APIs, self-hosted New API / Sub2API, or 66code):
